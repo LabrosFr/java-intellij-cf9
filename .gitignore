@@ -1,0 +1,7 @@
+### IntelliJ IDEA ###
+.idea/
+CF9DevLFHome.iml
+**/*.log
+
+### Mac OS ###
+.DS_Store
