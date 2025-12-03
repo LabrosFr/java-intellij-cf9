@@ -2,6 +2,6 @@
 .idea/
 CF9DevLFHome.iml
 **/*.log
-
+/out
 ### Mac OS ###
 .DS_Store
